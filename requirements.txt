@@ -1,0 +1,4 @@
+python-telegram-bot==20.7
+yt-dlp
+aiohttp==3.9.1
+requests>=2.28.0
